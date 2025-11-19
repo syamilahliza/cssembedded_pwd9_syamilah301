@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Pribadi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #706233 0%, #E1C78F 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #706233 0%, #E1C78F 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        header figure {
+            margin: 0 0 20px 0;
+        }
+
+        header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            display: block;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        article {
+            padding: 40px 30px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            color: #706233;
+            border-bottom: 3px solid #706233;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 12px 0;
+            color: #333;
+        }
+
+        td:first-child {
+            width: 40%;
+            color: #555;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #E1C78F;
+        }
+
+        address {
+            font-style: normal;
+            display: inline;
+        }
+
+        a {
+            color: #706233;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .pendidikan-item {
+            margin-bottom: 15px;
+            padding: 15px;
+            background-color: #E1C78F;
+            border-radius: 8px;
+            border-left: 4px solid #706233;
+        }
+
+        .pendidikan-item h3 {
+            margin: 0 0 5px 0;
+            color: #333;
+            font-size: 18px;
+        }
+
+        .pendidikan-item p {
+            margin: 5px 0;
+            color: #666;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .favo-singer {
+            background-color: #706233;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .hobi-text {
+            color: #666;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        footer {
+            background-color: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    
+    <main>
+
+        <header>
+            <figure>
+                <img src="asset/image/foto_biodata.jpg" alt="Foto Profil">
+            </figure>
+            <h1>SYAMILAH APRILLIZA</h1>
+            <p>Mahasiswa Sistem Informasi</p>
+        </header>
+
+        <article>
+
+            <section>
+                <h2>Biodata Pribadi</h2>
+                
+                <table>
+                    <tbody>
+                        <tr>
+                            <td>Nama Lengkap</td>
+                            <td>: Syamilah Aprilliza</td>
+                        </tr>
+                        <tr>
+                            <td>Tempat, Tanggal Lahir</td>
+                            <td>: Jakarta, 27 April 2006</td>
+                        </tr>
+                        <tr>
+                            <td>Jenis Kelamin</td>
+                            <td>: Perempuan</td>
+                        </tr>
+                        <tr>
+                            <td>Agama</td>
+                            <td>: Islam</td>
+                        </tr>
+                        <tr>
+                            <td>Status</td>
+                            <td>: Pelajar atau Mahasiswa</td>
+                        </tr>
+                        <tr>
+                            <td>Alamat</td>
+                            <td>
+                                : <address>Jl. Bhakti II No. 31, Jakarta Timur</address>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>No. Telepon</td>
+                            <td>
+                                : <a href="tel:+6281234567890">+62 812-3456-7890</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Email</td>
+                            <td>
+                                : <a href="mailto:syamilahaprilliza@gmail.com">syamilahaprillizae@gmail.com</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section>
+                <h2>Riwayat Pendidikan</h2>
+                
+                <article class="pendidikan-item">
+                    <h3>S1 Sistem Informasi</h3>
+                    <p>Universitas Indraprasta PGRI | <time datetime="2024">2024</time> - <time datetime="2028">2028</time></p>
+                </article>
+
+                <article class="pendidikan-item">
+                    <h3>MAN 14 Jakarta</h3>
+                    <p>Jurusan MIPA | <time datetime="2021">2010</time> - <time datetime="2024">2024</time></p>
+                </article>
+            </section>
+
+            <section>
+                <h2>Penyanyi Favorit</h2>
+                
+                <nav>
+                    <span class="favo-singer">Aimer</span>
+                    <span class="favo-singer">Kenshi Yonezu</span>
+                    <span class="favo-singer">Milet</span>
+                    <span class="favo-singer">YOASOBI</span>
+                    <span class="favo-singer">GFRIEND</span>
+                    <span class="favo-singer">Laufey</span>
+                </nav>
+            </section>
+
+            <section>
+                <h2>Hobi</h2>
+                <p class="hobi-text">Membaca, Coding, Dengarkan Musik, Memasak, Traveling, Fotografi</p>
+            </section>
+
+        </article>
+
+        <footer>
+            <p>© 2024 Biodata Pribadi | Dibuat dengan HTML & CSS (Embedded Style Sheet)</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
